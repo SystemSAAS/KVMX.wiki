@@ -1,5 +1,3 @@
----
-
 # Comunidad
 
 [🗨️ Foro de Discusión](https://github.com/SystemSAAS/KVManager-K8s/discussions)
