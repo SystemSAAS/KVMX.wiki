@@ -18,8 +18,8 @@ Antes de comenzar con la instalación del operador **KVMX**, asegúrate de cumpl
 Primero, clona el repositorio del proyecto en tu máquina local:
 
 ```bash
-git clone https://github.com/SystemSAAS/KVManager-K8s.git
-cd KVManager-K8s
+git clone https://github.com/SystemSAAS/KVMX.git
+cd KVMX
 ```
 
 ### 2. Desplegar CRDs
