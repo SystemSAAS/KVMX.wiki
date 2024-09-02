@@ -13,30 +13,30 @@ Este proyecto tiene como objetivo crear un operador de Kubernetes que permita ge
 
 ## Documentación
 
-### [Introducción](https://github.com/tu_usuario/tu_repositorio/wiki/Introducción)
+### [Introducción](https://github.com/SystemSAAS/KVManager-K8s/wiki/Introducción)
 Breve descripción de los objetivos y las bases del proyecto.
 
-### [Arquitectura](https://github.com/tu_usuario/tu_repositorio/wiki/Arquitectura)
+### [Arquitectura](https://github.com/SystemSAAS/KVManager-K8s/wiki/Arquitectura)
 Detalles sobre la arquitectura del operador, cómo interactúan los componentes y cómo se integran con Kubernetes y KVM.
 
-### [Instalación](https://github.com/tu_usuario/tu_repositorio/wiki/Instalación)
+### [Instalación](https://github.com/SystemSAAS/KVManager-K8s/wiki/Instalación)
 Guía paso a paso para instalar el operador en un clúster de Kubernetes.
 
-### [Configuración](https://github.com/tu_usuario/tu_repositorio/wiki/Configuración)
+### [Configuración](https://github.com/SystemSAAS/KVManager-K8s/wiki/Configuración)
 Instrucciones para configurar el operador, incluyendo ejemplos de archivos de configuración.
 
-### [Guía de Usuario](https://github.com/tu_usuario/tu_repositorio/wiki/Guía-de-Usuario)
+### [Guía de Usuario](https://github.com/SystemSAAS/KVManager-K8s/wiki/Guía-de-Usuario)
 Explicación detallada de cómo utilizar el operador para gestionar VMs en Kubernetes.
 
-### [Contribuciones](https://github.com/tu_usuario/tu_repositorio/wiki/Contribuciones)
+### [Contribuciones](https://github.com/SystemSAAS/KVManager-K8s/wiki/Contribuciones)
 Cómo contribuir al proyecto, incluyendo guías de desarrollo y estándares de código.
 
 ## Comunidad
 
-- [Foro de Discusión](https://github.com/tu_usuario/tu_repositorio/discussions)
-- [Lista de Tareas](https://github.com/tu_usuario/tu_repositorio/projects)
-- [Contribuir al Proyecto](https://github.com/tu_usuario/tu_repositorio/CONTRIBUTING.md)
+- [Foro de Discusión](https://github.com/SystemSAAS/KVManager-K8s/discussions)
+- [Lista de Tareas](https://github.com/SystemSAAS/KVManager-K8s/projects)
+- [Contribuir al Proyecto](https://github.com/SystemSAAS/KVManager-K8s/CONTRIBUTING.md)
 
 ## Licencia
 
-Este proyecto está licenciado bajo la Licencia MIT. [Ver más detalles](https://github.com/tu_usuario/tu_repositorio/LICENSE).
+Este proyecto está licenciado bajo la [Licencia AGPL-3.0](https://raw.githubusercontent.com/SystemSAAS/KVManager-K8s/main/LICENSE).
