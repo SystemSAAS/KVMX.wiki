@@ -1,18 +1,18 @@
 # **KVMX Wiki**
 
 ## **Inicio**
-- [Home](https://github.com/tu_usuario/tu_repositorio/wiki)
+- [Home](https://github.com/SystemSAAS/KVManager-K8s/wiki)
 
 ## **Documentación**
-- [Introducción](https://github.com/tu_usuario/tu_repositorio/wiki/Introducción)
-- [Arquitectura](https://github.com/tu_usuario/tu_repositorio/wiki/Arquitectura)
-- [Instalación](https://github.com/tu_usuario/tu_repositorio/wiki/Instalación)
-- [Configuración](https://github.com/tu_usuario/tu_repositorio/wiki/Configuración)
-- [Guía de Usuario](https://github.com/tu_usuario/tu_repositorio/wiki/Guía-de-Usuario)
+- [Introducción](https://github.com/SystemSAAS/KVManager-K8s/wiki/Introducción)
+- [Arquitectura](https://github.com/SystemSAAS/KVManager-K8s/wiki/Arquitectura)
+- [Instalación](https://github.com/SystemSAAS/KVManager-K8s/wiki/Instalación)
+- [Configuración](https://github.com/SystemSAAS/KVManager-K8s/wiki/Configuración)
+- [Guía de Usuario](https://github.com/SystemSAAS/KVManager-K8s/wiki/Guía-de-Usuario)
 
 ## **Contribuciones**
-- [Cómo Contribuir](https://github.com/tu_usuario/tu_repositorio/wiki/Contribuciones)
+- [Cómo Contribuir](https://github.com/SystemSAAS/KVManager-K8s/wiki/Contribuciones)
 
 ## **Comunidad**
-- [Foro de Discusión](https://github.com/tu_usuario/tu_repositorio/discussions)
-- [Lista de Tareas](https://github.com/tu_usuario/tu_repositorio/projects)
+- [Foro de Discusión](https://github.com/SystemSAAS/KVManager-K8s/discussions)
+- [Lista de Tareas](https://github.com/SystemSAAS/KVManager-K8s/projects)
